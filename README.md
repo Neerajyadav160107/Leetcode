@@ -6,6 +6,7 @@
 | ------- |
 | [0048-rotate-image](https://github.com/Neerajyadav160107/Leetcode/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/Neerajyadav160107/Leetcode/tree/master/0189-rotate-array) |
+| [0509-fibonacci-number](https://github.com/Neerajyadav160107/Leetcode/tree/master/0509-fibonacci-number) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/Neerajyadav160107/Leetcode/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Neerajyadav160107/Leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Neerajyadav160107/Leetcode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -157,6 +158,7 @@
 |  |
 | ------- |
 | [0118-pascals-triangle](https://github.com/Neerajyadav160107/Leetcode/tree/master/0118-pascals-triangle) |
+| [0509-fibonacci-number](https://github.com/Neerajyadav160107/Leetcode/tree/master/0509-fibonacci-number) |
 ## Greedy
 |  |
 | ------- |
@@ -173,4 +175,12 @@
 |  |
 | ------- |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Neerajyadav160107/Leetcode/tree/master/4065-rearrange-array-by-removing-distinct-values) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Neerajyadav160107/Leetcode/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Neerajyadav160107/Leetcode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
